@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "card_sn": "E650202687",
+      "soc_anpa_part_no": "ALM14811-CQ-B1-8-C",
+      "soc_factory_pn": "SWICPUSAM6111",
+      "soc_sn": "L16R22.Z2_119",
+      "soc_receipt_time": "11/19/2026 12:00:00 AM",
+      "soc_wip_date": "12/5/2026 3:56:34 AM",
+      "soc_ready_to_ship_ts": "12/6/2026 8:43:00 PM",
+      "soc_ship_date": "12/10/2026 8:23:00 AM"
+    },
+    {
+      "card_sn": "E650202805",
+      "soc_anpa_part_no": "ALM14811-CQ-B1-8-C",
+      "soc_factory_pn": "SWICPUSAM6111",
+      "soc_sn": "L16R22.Z2_119",
+      "soc_receipt_time": "11/19/2026 12:00:00 AM",
+      "soc_wip_date": "12/5/2026 3:20:12 AM",
+      "soc_ready_to_ship_ts": "12/6/2026 12:27:00 PM",
+      "soc_ship_date": "12/10/2026 8:23:00 AM"
+    },
+    {
+      "card_sn": "E652201477",
+      "soc_anpa_part_no": "ALM14811-CQ-B1-8-C",
+      "soc_factory_pn": "SWICPUSAM6111",
+      "soc_sn": "L14Y29.Z4_012",
+      "soc_receipt_time": "11/24/2026 12:00:00 AM",
+      "soc_wip_date": "12/4/2026 1:28:59 AM",
+      "soc_ready_to_ship_ts": "12/8/2026 1:21:00 AM",
+      "soc_ship_date": "12/10/2026 8:20:00 AM"
+    },
+    {
+      "card_sn": "E652202003",
+      "soc_anpa_part_no": "ALM14811-CQ-B1-8-C",
+      "soc_factory_pn": "SWICPUSAM6111",
+      "soc_sn": "L14Y29.Z4_012",
+      "soc_receipt_time": "11/24/2026 12:00:00 AM",
+      "soc_wip_date": "12/4/2026 1:24:11 PM",
+      "soc_ready_to_ship_ts": "12/7/2026 10:05:00 AM",
+      "soc_ship_date": "12/10/2026 8:29:00 AM"
+    }
+  ]
+}
