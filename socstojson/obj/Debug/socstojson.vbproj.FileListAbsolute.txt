@@ -1,0 +1,40 @@
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\bin\Debug\socstojson.exe.config
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\bin\Debug\socstojson.exe
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\bin\Debug\socstojson.pdb
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\bin\Debug\socstojson.xml
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\bin\Debug\Newtonsoft.Json.dll
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\bin\Debug\npgsqlalo.dll
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\bin\Debug\npgsqlalo.pdb
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.vbproj.AssemblyReference.cache
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.Form1.resources
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.Resources.resources
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.vbproj.GenerateResource.cache
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.vbproj.CoreCompileInputs.cache
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.vbproj.Up2Date
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.exe
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.xml
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.pdb
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.exe.config
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\Interop.FITSDLL.dll
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.vbproj.ResolveComReference.cache
+E:\VS fabrinet 2024 end of year\SWAT\socstojson\socstojson\obj\Debug\socstojson.Form2.resources
+D:\socstojson\socstojson\bin\Debug\socstojson.exe.config
+D:\socstojson\socstojson\bin\Debug\socstojson.exe
+D:\socstojson\socstojson\bin\Debug\socstojson.pdb
+D:\socstojson\socstojson\bin\Debug\socstojson.xml
+D:\socstojson\socstojson\bin\Debug\Newtonsoft.Json.dll
+D:\socstojson\socstojson\bin\Debug\npgsqlalo.dll
+D:\socstojson\socstojson\bin\Debug\npgsqlalo.pdb
+D:\socstojson\socstojson\obj\Debug\socstojson.vbproj.AssemblyReference.cache
+D:\socstojson\socstojson\obj\Debug\socstojson.exe.config
+D:\socstojson\socstojson\obj\Debug\Interop.FITSDLL.dll
+D:\socstojson\socstojson\obj\Debug\socstojson.vbproj.ResolveComReference.cache
+D:\socstojson\socstojson\obj\Debug\socstojson.Form1.resources
+D:\socstojson\socstojson\obj\Debug\socstojson.Form2.resources
+D:\socstojson\socstojson\obj\Debug\socstojson.Resources.resources
+D:\socstojson\socstojson\obj\Debug\socstojson.vbproj.GenerateResource.cache
+D:\socstojson\socstojson\obj\Debug\socstojson.vbproj.CoreCompileInputs.cache
+D:\socstojson\socstojson\obj\Debug\socstojson.vbproj.Up2Date
+D:\socstojson\socstojson\obj\Debug\socstojson.exe
+D:\socstojson\socstojson\obj\Debug\socstojson.xml
+D:\socstojson\socstojson\obj\Debug\socstojson.pdb
