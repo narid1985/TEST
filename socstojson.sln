@@ -1,9 +1,11 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36109.1 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "socstojson", "socstojson\socstojson.vbproj", "{17D2B5F4-F335-4A21-A3BA-43DF84A26FDC}"
+EndProject
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "UpdateReadyToShip", "UpdateReadyToShip\UpdateReadyToShip.vbproj", "{A8E4C3B1-7F29-4D6E-9B12-5C8F1A2E3D40}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +17,10 @@ Global
 		{17D2B5F4-F335-4A21-A3BA-43DF84A26FDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{17D2B5F4-F335-4A21-A3BA-43DF84A26FDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{17D2B5F4-F335-4A21-A3BA-43DF84A26FDC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8E4C3B1-7F29-4D6E-9B12-5C8F1A2E3D40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8E4C3B1-7F29-4D6E-9B12-5C8F1A2E3D40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8E4C3B1-7F29-4D6E-9B12-5C8F1A2E3D40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8E4C3B1-7F29-4D6E-9B12-5C8F1A2E3D40}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
